@@ -1,35 +1,125 @@
-import { useState } from 'react'
-import reactLogo from './assets/react.svg'
-import viteLogo from '/vite.svg'
-import './App.css'
+import React from 'react';
+import { Layout, Menu, Card, Col, Row, theme } from 'antd';
 
-function App() {
-  const [count, setCount] = useState(0)
+const { Meta } = Card;
+const { Header, Content, Footer } = Layout;
+
+const items = [
+  {
+    key: 'home',
+    label: 'Blue Ocean Garments and Safety Supply Inc',
+  },
+  {
+    key: 'gallery',
+    label: 'Gallery',
+  },
+  {
+    key: 'about-us',
+    label: 'About Us',
+  },
+];
+
+const App: React.FC = () => {
+  const {
+    token: { colorBgContainer },
+  } = theme.useToken();
 
   return (
-    <>
-      <div>
-        <a href="https://vitejs.dev" target="_blank">
-          <img src={viteLogo} className="logo" alt="Vite logo" />
-        </a>
-        <a href="https://react.dev" target="_blank">
-          <img src={reactLogo} className="logo react" alt="React logo" />
-        </a>
-      </div>
-      <h1>Vite + React</h1>
-      <div className="card">
-        <button onClick={() => setCount((count) => count + 1)}>
-          count is {count}
-        </button>
-        <p>
-          Edit <code>src/App.tsx</code> and save to test HMR
-        </p>
-      </div>
-      <p className="read-the-docs">
-        Click on the Vite and React logos to learn more
-      </p>
-    </>
-  )
-}
+    <Layout>
+      <Header
+        style={{
+          position: 'sticky',
+          top: 0,
+          zIndex: 1,
+          width: '100%',
+          display: 'flex',
+          alignItems: 'center',
+          background: '#ffff',
+        }}
+      >
+        <Menu
+          mode="horizontal"
+          defaultSelectedKeys={['2']}
+          items={items}
+          style={{ flex: 1, minWidth: 0 }}
+        />
+      </Header>
+      <Content style={{ padding: '0' }} className='centered-content'>
+        
+        <div
+          style={{
+            padding: 24,
+            height: '100%',
+            background: colorBgContainer,
+          }}
+          className='inner-content'
+        >
+          <Row gutter={16}>
+            <Col span={8}>
+              <Card
+                hoverable
+                style={{ width: 400 }}
+                cover={<img alt="example" src="https://os.alipayobjects.com/rmsportal/QBnOOoLaAfKPirc.png" />}
+              >
+                <Meta title="Europe Street beat" description="www.instagram.com" />
+              </Card>
+            </Col>
+            <Col span={8}>
+              <Card
+                hoverable
+                style={{ width: 400 }}
+                cover={<img alt="example" src="https://os.alipayobjects.com/rmsportal/QBnOOoLaAfKPirc.png" />}
+              >
+                <Meta title="Europe Street beat" description="www.instagram.com" />
+              </Card>
+            </Col>
+            <Col span={8}>
+              <Card
+                hoverable
+                style={{ width: 400 }}
+                cover={<img alt="example" src="https://os.alipayobjects.com/rmsportal/QBnOOoLaAfKPirc.png" />}
+              >
+                <Meta title="Europe Street beat" description="www.instagram.com" />
+              </Card>
+            </Col>
+          </Row>
+          <br />
+          <Row gutter={16}>
+            <Col span={8}>
+              <Card
+                hoverable
+                style={{ width: 400 }}
+                cover={<img alt="example" src="https://os.alipayobjects.com/rmsportal/QBnOOoLaAfKPirc.png" />}
+              >
+                <Meta title="Europe Street beat" description="www.instagram.com" />
+              </Card>
+            </Col>
+            <Col span={8}>
+              <Card
+                hoverable
+                style={{ width: 400 }}
+                cover={<img alt="example" src="https://os.alipayobjects.com/rmsportal/QBnOOoLaAfKPirc.png" />}
+              >
+                <Meta title="Europe Street beat" description="www.instagram.com" />
+              </Card>
+            </Col>
+            <Col span={8}>
+              <Card
+                hoverable
+                style={{ width: 400 }}
+                cover={<img alt="example" src="https://os.alipayobjects.com/rmsportal/QBnOOoLaAfKPirc.png" />}
+              >
+                <Meta title="Europe Street beat" description="www.instagram.com" />
+              </Card>
+            </Col>
+          </Row>
+        </div>
+      </Content>
+      <Footer style={{ textAlign: 'center', marginTop: 'auto'}}>
+        Blue Ocean Garments and Safety Supply Inc ©{new Date().getFullYear()}
+      </Footer>
+    </Layout>
+  );
+};
 
-export default App
+export default App;
