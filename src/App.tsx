@@ -1,5 +1,6 @@
 import React from 'react';
 import { Layout, Menu, Card, Col, Row, theme } from 'antd';
+import WaveBanner from './components/wave-banner';
 
 const { Meta } = Card;
 const { Header, Content, Footer } = Layout;
@@ -44,6 +45,9 @@ const App: React.FC = () => {
           style={{ flex: 1, minWidth: 0 }}
         />
       </Header>
+      <Content style={{ padding: '0', background: 'radial-gradient(at left top, #2767C1, #170C6D)', height: '700px'}}>
+          <WaveBanner />
+      </Content>
       <Content style={{ padding: '0' }} className='centered-content'>
         
         <div
