@@ -1,5 +1,5 @@
 import React from 'react';
-import { Layout, Menu, Card, Col, Row, theme } from 'antd';
+import { Layout, Menu, Card, Col, Row, Image, theme } from 'antd';
 import WaveBanner from './components/wave-banner';
 
 const { Meta } = Card;
@@ -45,43 +45,46 @@ const App: React.FC = () => {
           style={{ flex: 1, minWidth: 0 }}
         />
       </Header>
-      <Content style={{ padding: '0', background: 'radial-gradient(at left top, #2767C1, #170C6D)', height: '700px'}}>
+      <Content style={{ padding: '0', background: '#EEEDEB', height: '550px'}}>
           <WaveBanner />
       </Content>
       <Content style={{ padding: '0' }} className='centered-content'>
-        
         <div
           style={{
             padding: 24,
             height: '100%',
             background: colorBgContainer,
+            paddingLeft: '170px'
           }}
           className='inner-content'
         >
+          <div className='inner-content flex'>
+            <h1>Cover all</h1>
+          </div>
           <Row gutter={16}>
             <Col span={8}>
               <Card
                 hoverable
                 style={{ width: 400 }}
-                cover={<img alt="example" src="https://os.alipayobjects.com/rmsportal/QBnOOoLaAfKPirc.png" />}
+                cover={<img alt="example" src="https://i.ebayimg.com/images/g/a8IAAOSwqbFihhEa/s-l1200.jpg" />}
               >
-                <Meta title="Europe Street beat" description="www.instagram.com" />
+                <Meta title="Cover all" description="www.instagram.com" />
               </Card>
             </Col>
             <Col span={8}>
               <Card
                 hoverable
                 style={{ width: 400 }}
-                cover={<img alt="example" src="https://os.alipayobjects.com/rmsportal/QBnOOoLaAfKPirc.png" />}
+                cover={<img alt="example" src="https://st4.depositphotos.com/16122460/24085/i/450/depositphotos_240852354-stock-photo-protective-workwear-white-background-safety.jpg" />}
               >
-                <Meta title="Europe Street beat" description="www.instagram.com" />
+                <Meta title="Safety equiments" description="www.instagram.com" />
               </Card>
             </Col>
             <Col span={8}>
               <Card
                 hoverable
                 style={{ width: 400 }}
-                cover={<img alt="example" src="https://os.alipayobjects.com/rmsportal/QBnOOoLaAfKPirc.png" />}
+                cover={<img alt="example" src="https://i.pinimg.com/736x/43/7e/80/437e8059dfa8e4bcc9b745c3b191ce43.jpg" />}
               >
                 <Meta title="Europe Street beat" description="www.instagram.com" />
               </Card>
