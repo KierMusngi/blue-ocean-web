@@ -1,13 +1,13 @@
 import React from "react";
 import { Image } from "antd";
 
-const WaveBanner: React.FC = () => {
+const Banner: React.FC = () => {
     return(
         <>
             <div className="inner-head flex" style={{paddingTop: '100px'}}>
                 <Image
                     width={1000}
-                    src="./src/assets/blue-ocean-logo.png"
+                    src="./blue-ocean-logo.png"
                     preview={false}
                 />
             </div>
@@ -19,11 +19,11 @@ const WaveBanner: React.FC = () => {
                     <use xlinkHref="#gentle-wave" x="48" y="0" fill="rgba(21, 18, 184, 0.7" />
                     <use xlinkHref="#gentle-wave" x="48" y="3" fill="rgba(21, 18, 184, 0.5)" />
                     <use xlinkHref="#gentle-wave" x="48" y="5" fill="rgba(21, 18, 184, 0.3)" />
-                    <use xlinkHref="#gentle-wave" x="48" y="7" fill="#1512b8" />
+                    <use xlinkHref="#gentle-wave" x="48" y="7" fill="rgba(21, 18, 184, 0.2)" />
                 </g>
             </svg>
         </>
     );
 }
 
-export default WaveBanner;
+export default Banner;
