@@ -12,10 +12,6 @@ export const AppHeader = () => {
           key: 'gallery',
           label: 'Gallery',
         },
-        {
-          key: 'about-us',
-          label: 'About Us',
-        },
     ];
 
     return (
