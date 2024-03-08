@@ -26,6 +26,7 @@ export const AppHeader = () => {
                     background: '#ffff',
                 }}
             >
+                <img src="./blue-ocean-icon-logo.png" alt="logo" width={40} />
                 <Menu
                     mode="horizontal"
                     defaultSelectedKeys={['2']}

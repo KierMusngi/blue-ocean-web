@@ -1,6 +1,6 @@
 import React from 'react'
 import Card from 'antd/es/card/Card'
-import { Flex, Typography } from 'antd'
+import { Flex, Space, Typography } from 'antd'
 
 export const Gallery = () => {
     const imgStyle: React.CSSProperties = {
@@ -8,13 +8,37 @@ export const Gallery = () => {
         width: '500px'
     };
     return (
+      <>
+        <div style={{marginTop: '100px', marginBottom: '100px', minWidth: '300px'}}>
+          <Flex align='center' justify='space-evenly'>
+            <Space direction='vertical' >
+              <Typography.Title level={1} style={{fontSize: 72, margin: 0}}>
+                We are commited
+              </Typography.Title>
+              <Typography.Title level={1} style={{fontSize: 72, margin: 0}}>
+                to your safety ✅
+              </Typography.Title>
+            </Space>
+            <img
+              src="./safety.png"
+              alt="safety"
+              width={1200}
+            />
+          </Flex>
+        </div>
         <Card style={{
             minWidth: 300,
-            marginBottom: 10,
-            marginLeft: 36,
-            marginRight: 36}}
+            marginBottom: 100,
+            marginLeft: 250,
+            marginRight: 250}}
         >
+          <Space direction='vertical'>
             <div>
+                <Flex justify='center' style={{paddingTop: 20, paddingBottom: 20}}>
+                  <Typography.Title level={1} style={{fontSize: 50, margin: 0}}>
+                      Product Gallery
+                  </Typography.Title>
+                </Flex>
                 <Flex gap="middle" justify="flex-start" style={{marginBottom: 30}}>
                     <img
                       alt="avatar"
@@ -46,6 +70,8 @@ export const Gallery = () => {
                     />
                 </Flex>
             </div>
+          </Space>
         </Card>
+      </>
     )
 }
