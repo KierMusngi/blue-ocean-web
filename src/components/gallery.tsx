@@ -1,12 +1,8 @@
 import React from 'react'
 import Card from 'antd/es/card/Card'
-import { Flex, Typography, Button } from 'antd'
+import { Flex, Typography } from 'antd'
 
 export const Gallery = () => {
-    const cardStyle: React.CSSProperties = {
-        minWidth: 300
-    };
-  
     const imgStyle: React.CSSProperties = {
         display: 'block',
         width: '500px'
