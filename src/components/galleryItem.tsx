@@ -29,11 +29,13 @@ export const GalleryItem = ({ title, description, image }: GalleryItemProps)  =>
                     <Typography.Title level={1}>
                       {title}
                     </Typography.Title>
+
                     <div style={{width: 500}}>
                       <Typography.Text>
                         {description}
                       </Typography.Text>
                     </div>
+
                     <Typography.Title level={4}>
                       Materials
                     </Typography.Title>
@@ -48,6 +50,7 @@ export const GalleryItem = ({ title, description, image }: GalleryItemProps)  =>
                       ✅ Polycotton
                       </Typography.Text>
                     </Space>
+
                     <Typography.Title level={4}>
                       Sizes
                     </Typography.Title>
@@ -78,6 +81,7 @@ export const GalleryItem = ({ title, description, image }: GalleryItemProps)  =>
                         <ColorPicker defaultValue='#FF0000' disabled/>
                       </Space>
                     </Space>
+                    
                   </Flex>
               </Flex>
             </Space>

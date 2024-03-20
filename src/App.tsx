@@ -1,13 +1,18 @@
 import React from 'react';
-import Banner from './components/banner';
-import { Gallery } from './components/gallery';
-import { Slogan } from './components/slogan';
+import { useMediaQuery } from 'react-responsive';
+import './App.css';
+
+import { AppHeader } from './components/appHeader';
+import { AppContent } from './components/appContent';
+import { AppFooter } from './components/appFooter';
+
 const App: React.FC = () => {
+  const isMobile = useMediaQuery({ query: '(max-width: 992px)' });
   return (
     <>
-      <Banner />
-      <Slogan />
-      <Gallery />
+      <AppHeader isMobile={isMobile} />
+      <AppContent />
+      <AppFooter />
     </>
   );
 };

@@ -1,38 +1,57 @@
 import { Header } from 'antd/es/layout/layout';
-import { Menu } from 'antd';
+import { Button, Row, Col, Flex, Space } from 'antd';
+import { AppHeaderMobile } from './appHeaderMobile';
 
-export const AppHeader = () => {
-    const items = [
-        {
-          key: 'home',
-          label: 'Blue Ocean Garments and Safety Supply Inc',
-        },
-        {
-          key: 'gallery',
-          label: 'Gallery',
-        },
-    ];
+interface AppHeaderProps {
+    isMobile: boolean
+};
 
+export const AppHeader = (props: AppHeaderProps) => {
+    const {
+        isMobile
+    } = props;
+
+
+    const headerStyle: React.CSSProperties = {
+        textAlign: 'center',
+        paddingInline: 48,
+        lineHeight: '64px',
+        backgroundColor: '#fff',
+        height: '100px'
+    };
     return (
         <>
-            <Header
-                style={{
-                    position: 'sticky',
-                    top: 0,
-                    zIndex: 1,
-                    width: '100%',
-                    display: 'flex',
-                    alignItems: 'center',
-                    background: '#ffff',
-                }}
-            >
-                <img src="./blue-ocean-icon-logo.png" alt="logo" width={40} />
-                <Menu
-                    mode="horizontal"
-                    defaultSelectedKeys={['2']}
-                    items={items}
-                    style={{ flex: 1, minWidth: 0 }}
-                />
+            <Header style={headerStyle}>
+                {isMobile ? (
+                    <AppHeaderMobile />
+                ):(
+                    <Row justify={'start'} style={{height: '100%'}}>
+                        <Col span={8}>
+                            <Flex justify='center' align='center' style={{height: '100%'}}>
+                                <img
+                                    src="./blue-ocean-logo.png"
+                                    alt="blue-ocean"
+                                    width={200}
+                                />
+                            </Flex>
+                        </Col>
+                        <Col span={8}>
+                            <Flex justify='center' align='center' style={{height: '100%'}}>
+                                <Space size={'large'}>
+                                    <Button type='text'>
+                                        Home
+                                    </Button>
+                                    <Button type='text'>
+                                        Gallery
+                                    </Button>
+                                    <Button type='text'>
+                                        About Us
+                                    </Button>
+                                </Space>
+                            </Flex>
+                        </Col>
+                    </Row>
+                )}
             </Header>
         </>
     )

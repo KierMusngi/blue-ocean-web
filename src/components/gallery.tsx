@@ -9,6 +9,7 @@ export const Gallery = () => {
             Product Gallery
           </Typography.Title>
         </Flex>
+        
         <div style={{marginBottom: 100}}>
           <Flex justify='space-evenly'>
             <GalleryItem 
@@ -16,24 +17,11 @@ export const Gallery = () => {
               description='A Coverall Safety Uniform is a highly functional and protective garment designed to ensure the safety and well-being of individuals in various industrial and hazardous work environments. Crafted with precision and attention to detail, this uniform serves as a reliable shield against potential workplace hazards, offering a comprehensive solution for workers across different industries.'
               image='./cover-alls.png'
             />
-            <GalleryItem 
+            {/* <GalleryItem 
               title="Officer's Uniform"
               description='Short sleeve or long sleeve'
               image='./officers-uniform.png'
-            />
-          </Flex>
-          <br />
-          <Flex justify='space-evenly'>
-            <GalleryItem 
-              title="Officer's Pants"
-              description='A Coverall Safety Uniform is a highly functional and protective garment designed to ensure the safety and well-being of individuals in various industrial and hazardous work environments. Crafted with precision and attention to detail, this uniform serves as a reliable shield against potential workplace hazards, offering a comprehensive solution for workers across different industries.'
-              image='./officers-pants.png'
-            />
-            <GalleryItem 
-              title="Officer's Uniform (Brown)"
-              description='Short sleeve or long sleeve'
-              image='./officers-uniform-brown.png'
-            />
+            /> */}
           </Flex>
         </div>
       </>
