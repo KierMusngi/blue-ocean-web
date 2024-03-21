@@ -17,7 +17,7 @@ export const AppHeader = (props: AppHeaderProps) => {
         paddingInline: 48,
         lineHeight: '64px',
         backgroundColor: '#fff',
-        height: '100px'
+        height: '100px',
     };
     return (
         <>
@@ -29,9 +29,9 @@ export const AppHeader = (props: AppHeaderProps) => {
                         <Col span={8}>
                             <Flex justify='center' align='center' style={{height: '100%'}}>
                                 <img
-                                    src="./blue-ocean-logo.png"
+                                    src="./blue-ocean-icon-logo.png"
                                     alt="blue-ocean"
-                                    width={200}
+                                    width={50}
                                 />
                             </Flex>
                         </Col>

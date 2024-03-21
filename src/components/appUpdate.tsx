@@ -6,7 +6,7 @@ export const AppUpdate = () => {
         <div style={{
             height: '350px',
             width: '100%',
-            backgroundImage: 'url("./ocean-update.jpg")',
+            backgroundImage: 'url("./ocean-update.png")',
             backgroundSize: 'cover',
             backgroundPosition: 'center',
             marginTop: '25px',
