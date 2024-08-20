@@ -3,7 +3,7 @@ import { SampleCard } from "./sampleCard";
 
 export const Info = () => {
     return (
-        <Container maxW='100%' paddingTop='20px'>
+        <Container maxW='100%' padding='40px'>
             <Center>
                 <Flex>
                     <Box margin='5px'>

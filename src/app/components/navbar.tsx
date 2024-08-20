@@ -2,7 +2,7 @@ import { Container, Text, Button, Flex, Box, Spacer } from "@chakra-ui/react";
 
 export const Navbar = () => {
     return (
-        <Container maxW='100%' height='100%' bg='blue.900' padding='15px' color='white'>
+        <Container maxW='100%' height='100%' bg='#14274E' padding='15px' color='white'>
             <Flex>
                 <Box>
                     <Text fontSize='2xl'>BLUE OCEAN GARMENTS</Text>

@@ -3,7 +3,7 @@ import { LANGUAGE_ITEMS } from "../utils/languageItems";
 
 export const AboutUs = () => {
     return (
-        <Container maxW='100%' bg='grey' color='white'>
+        <Container maxW='100%'>
         <Box position='relative' width='100%' height='500px'>
           <AbsoluteCenter>
           <Center>

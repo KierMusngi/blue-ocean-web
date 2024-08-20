@@ -2,7 +2,7 @@ import { AbsoluteCenter, Box, Button, Center, Container, Text } from "@chakra-ui
 
 export const Testimonials = () => {
     return (
-        <Container maxW='100%'>
+        <Container maxW='100%' bg='#14274E' color='white'>
             <Box position='relative' width='100%' height='500px'>
                 <AbsoluteCenter>
                     <Center>

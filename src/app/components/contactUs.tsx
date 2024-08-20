@@ -2,10 +2,10 @@ import { AbsoluteCenter, Box, Button, Center, Container, FormControl, FormLabel,
 
 export const ContactUs = () => {
     return (
-        <Container maxW='100%' bg='blue.800'>
+        <Container maxW='100%' bg='#394867' color='white'>
             <Box position='relative' width='100%' height='500px'>
                 <AbsoluteCenter>
-                    <Text fontSize='4xl' mb='50px'>OUR CLIENTS</Text>
+                    <Text fontSize='4xl' mb='50px'>CONTACT US</Text>
                     <VStack spacing={4}>
                         <FormControl id="name" isRequired>
                             <FormLabel>Name</FormLabel>
