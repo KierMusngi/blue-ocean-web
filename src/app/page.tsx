@@ -1,21 +1,27 @@
-import { ChakraProvider } from "@chakra-ui/react";
-import { Button } from "@chakra-ui/react";
-import { ReactNode } from "react";
-import HomePage from "./pages/home";
+import { Box, ChakraProvider, Container, Text, Center, Button, AbsoluteCenter } from "@chakra-ui/react";
+import { Navbar } from "./components/navbar";
+import { Banner } from "./components/banner";
+import { Info } from "./components/info";
+import { LANGUAGE_ITEMS } from "./utils/languageItems";
+import { AboutUs } from "./components/aboutUs";
+import { Clients } from "./components/clients";
+import { Testimonials } from "./components/testimonials";
+import { ContactUs } from "./components/contactUs";
+import { Footer } from "./components/footer";
 
-interface HomeProps{
-  children: ReactNode
-};
-
-const Home:React.FC<HomeProps> = ({ children }) => {
+const Home = () => {
   return (
     <ChakraProvider>
-      <h1>Hello World!</h1>
-      <Button>Hello</Button>
-      {children}
-      <HomePage />
+      <Navbar />
+      <Banner />
+      <Info />
+      <AboutUs />
+      <Clients />
+      <Testimonials />
+      <ContactUs />
+      <Footer />
     </ChakraProvider>
   );
-}
+};
 
 export default Home;
