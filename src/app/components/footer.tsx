@@ -1,17 +1,26 @@
-import { AbsoluteCenter, Box, Center, Container, Flex, Text } from "@chakra-ui/react";
+import { AbsoluteCenter, Box, Image, Center, Container, Flex, Text } from "@chakra-ui/react";
+import blueOceanlogo from '../../assets/images/blue-ocean-logo.png';
 
 export const Footer = () => {
     return (
         <>
-            <Container maxW='100%' bg='#9BA4B4' color='white'>
+            <Container maxW='100%' bg='#9BA4B4'>
                 <Flex>
                 <Box position='relative' width='100%' height='500px'>
                     <AbsoluteCenter>
                         <Center>
-                            <Text fontSize='2xl'>BLUE OCEAN GARMENTS</Text>
+                            <Image
+                                src={blueOceanlogo.src}
+                                w='300px'
+                            />
                         </Center>
-                        <Center mt='10px'>
-                            B 12 L34 Brgy. Bulihan Cavite
+                        <br />
+                        <Center mt='10px' width='300px'>
+                            <Text>
+                                Paris Building Zone 1,
+                                Brgy. Bulihan Silang Cavite City,
+                                Philippines 4118
+                            </Text>
                         </Center>
                     </AbsoluteCenter>
                 </Box>
@@ -27,8 +36,8 @@ export const Footer = () => {
                 </Box>
                 </Flex>
             </Container>
-            <Container maxW='100%' bg='#00334E' color='white'>
-                <Center>BLUE OCEAN GARMENTS © 2024</Center>
+            <Container maxW='100%'>
+                <Center>Blue Ocean Garments © 2024</Center>
             </Container>
         </>
     )

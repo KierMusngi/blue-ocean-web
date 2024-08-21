@@ -13,7 +13,7 @@ export const AboutUs = () => {
             {LANGUAGE_ITEMS.ABOUT_US}
           </Center>
           <Center mt='50px'>
-            <Button>Learn More</Button>
+            <Button colorScheme='blue'>Learn More</Button>
           </Center>
           </AbsoluteCenter>
         </Box>

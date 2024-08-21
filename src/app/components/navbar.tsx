@@ -1,24 +1,32 @@
-import { Container, Text, Button, Flex, Box, Spacer } from "@chakra-ui/react";
+import { Container, Image, Button, Flex, Box, Spacer, AbsoluteCenter } from "@chakra-ui/react";
+import blueOceanlogo from '../../assets/images/blue-ocean-logo.png';
 
 export const Navbar = () => {
     return (
-        <Container maxW='100%' height='100%' bg='#14274E' padding='15px' color='white'>
+        <Container maxW='100%' height='100%' padding='15px' position='relative'>
             <Flex>
                 <Box>
-                    <Text fontSize='2xl'>BLUE OCEAN GARMENTS</Text>
+                    <Image
+                        src={blueOceanlogo.src}
+                        w='300px'
+                    />
                 </Box>
                 <Spacer />
-                <Box>
-                    <Button variant='ghost' color='white'>
+                <Box
+                    display="flex"
+                    justifyContent="center" // Centers horizontally
+                    alignItems="center" // Centers vertically
+                >
+                    <Button variant='ghost'>
                         About
                     </Button>
-                    <Button variant='ghost' color='white'>
+                    <Button variant='ghost'>
                         Services
                     </Button>
-                    <Button variant='ghost' color='white'>
+                    <Button variant='ghost'>
                         Pricing
                     </Button>
-                    <Button variant='ghost' color='white'>
+                    <Button variant='ghost'>
                         Contact
                     </Button>
                 </Box>

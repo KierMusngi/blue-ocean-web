@@ -14,8 +14,8 @@ const Home = () => {
     <ChakraProvider>
       <Navbar />
       <Banner />
-      <Info />
       <AboutUs />
+      <Info />
       <Clients />
       <Testimonials />
       <ContactUs />
