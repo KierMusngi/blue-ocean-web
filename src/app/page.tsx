@@ -1,22 +1,20 @@
-import { Box, ChakraProvider, Container, Text, Center, Button, AbsoluteCenter } from "@chakra-ui/react";
+import { ChakraProvider } from "@chakra-ui/react";
 import { Navbar } from "./components/navbar";
 import { Banner } from "./components/banner";
 import { Gallery } from "./components/gallery";
 import { AboutUs } from "./components/aboutUs";
-import { Clients } from "./components/clients";
-import { Testimonials } from "./components/testimonials";
+import { Virtue } from "./components/virtue";
 import { ContactUs } from "./components/contactUs";
 import { Footer } from "./components/footer";
 
 const Home = () => {
   return (
     <ChakraProvider>
-      {/* <Navbar /> */}
+      <Navbar />
       <Banner />
       <AboutUs />
       <Gallery />
-      <Clients />
-      <Testimonials />
+      <Virtue />
       <ContactUs />
       <Footer />
     </ChakraProvider>

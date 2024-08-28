@@ -1,11 +1,17 @@
-import { AbsoluteCenter, Box, Button, Center, Container, FormControl, FormLabel, Input, Text, Textarea, VStack } from "@chakra-ui/react";
+import { AbsoluteCenter, Box, Button, Container, FormControl, FormLabel, Heading, Input, Textarea, VStack } from "@chakra-ui/react";
+import bg from '../../assets/images/ocean-update.png';
 
 export const ContactUs = () => {
     return (
-        <Container maxW='100%' bg='#394867' color='white'>
-            <Box position='relative' width='100%' height='500px'>
-                <AbsoluteCenter>
-                    <Text fontSize='4xl' mb='50px'>CONTACT US</Text>
+        <Container maxW='100%' bg='#394867' color='white'
+            backgroundImage={`url(${bg.src})`}
+            backgroundPosition='center'
+            backgroundSize='cover'
+            backgroundRepeat='no-repeat'
+        >
+            <Box position='relative' width='100%' height='600px'>
+                <AbsoluteCenter w={700}>
+                    <Heading mb={10}>CONTACT US</Heading>
                     <VStack spacing={4}>
                         <FormControl id="name" isRequired>
                             <FormLabel>Name</FormLabel>
@@ -22,7 +28,7 @@ export const ContactUs = () => {
                             <Textarea placeholder="Your Message" />
                         </FormControl>
 
-                        <Button type="submit" colorScheme="teal" size="lg" width="full">
+                        <Button type="submit" colorScheme="blue" size="lg" width="full">
                           Submit
                         </Button>
                     </VStack>

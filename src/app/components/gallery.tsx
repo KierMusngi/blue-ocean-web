@@ -1,5 +1,5 @@
 import { Box, Center, Container, Flex, SimpleGrid } from "@chakra-ui/react";
-import { SampleCard } from "./sampleCard";
+import { ProductItem } from "./productItem";
 
 import apron from '../../assets/images/apron.png';
 import chefsHat from '../../assets/images/chefs-hat.png';
@@ -28,61 +28,61 @@ export const Gallery = () => {
                 <Flex>
                     <SimpleGrid columns={4}>
                         <Box margin='5px'>
-                            <SampleCard imageSrc={coverAll.src}/>
+                            <ProductItem imageSrc={coverAll.src}/>
                         </Box>
                         <Box margin='5px'>
-                            <SampleCard imageSrc={cookPolo.src}/>
+                            <ProductItem imageSrc={cookPolo.src}/>
                         </Box>
                         <Box margin='5px'>
-                            <SampleCard imageSrc={officersUniformBrown.src}/>
+                            <ProductItem imageSrc={officersUniformBrown.src}/>
                         </Box>
                         <Box margin='5px'>
-                            <SampleCard imageSrc={workPants.src}/>
+                            <ProductItem imageSrc={workPants.src}/>
                         </Box>
                         <Box margin='5px'>
-                            <SampleCard imageSrc={checkeredPants.src}/>
+                            <ProductItem imageSrc={checkeredPants.src}/>
                         </Box>
                         <Box margin='5px'>
-                            <SampleCard imageSrc={apron.src}/>
+                            <ProductItem imageSrc={apron.src}/>
                         </Box>
                         <Box margin='5px'>
-                            <SampleCard imageSrc={chefsHat.src}/>
+                            <ProductItem imageSrc={chefsHat.src}/>
                         </Box>
                         <Box margin='5px'>
-                            <SampleCard imageSrc={hardHat.src}/>
+                            <ProductItem imageSrc={hardHat.src}/>
                         </Box>
                         <Box margin='5px'>
-                            <SampleCard imageSrc={knittedGloves.src}/>
+                            <ProductItem imageSrc={knittedGloves.src}/>
                         </Box>
                         <Box margin='5px'>
-                            <SampleCard imageSrc={leatherGloves.src}/>
+                            <ProductItem imageSrc={leatherGloves.src}/>
                         </Box>
                         <Box margin='5px'>
-                            <SampleCard imageSrc={officersPants.src}/>
+                            <ProductItem imageSrc={officersPants.src}/>
                         </Box>
                         <Box margin='5px'>
-                            <SampleCard imageSrc={officersUniform.src}/>
+                            <ProductItem imageSrc={officersUniform.src}/>
                         </Box>
                         <Box margin='5px'>
-                            <SampleCard imageSrc={officersPantsBrown.src}/>
+                            <ProductItem imageSrc={officersPantsBrown.src}/>
                         </Box>
                         <Box margin='5px'>
-                            <SampleCard imageSrc={safetyGoggles.src}/>
+                            <ProductItem imageSrc={safetyGoggles.src}/>
                         </Box>
                         <Box margin='5px'>
-                            <SampleCard imageSrc={safetyShoesHigh.src}/>
+                            <ProductItem imageSrc={safetyShoesHigh.src}/>
                         </Box>
                         <Box margin='5px'>
-                            <SampleCard imageSrc={safetyShoesLow.src}/>
+                            <ProductItem imageSrc={safetyShoesLow.src}/>
                         </Box>
                         <Box margin='5px'>
-                            <SampleCard imageSrc={safetyVest.src}/>
+                            <ProductItem imageSrc={safetyVest.src}/>
                         </Box>
                         <Box margin='5px'>
-                            <SampleCard imageSrc={shoulderBoard.src}/>
+                            <ProductItem imageSrc={shoulderBoard.src}/>
                         </Box>
                         <Box margin='5px'>
-                            <SampleCard imageSrc={winterJacketParka.src}/>
+                            <ProductItem imageSrc={winterJacketParka.src}/>
                         </Box>
                     </SimpleGrid>
                 </Flex>

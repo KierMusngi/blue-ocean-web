@@ -31,10 +31,10 @@ export const Banner = () => {
                 transform="translate(-50%, -50%)"
             >
                 <Image
-                    src={logo.src} // Replace with your logo source
+                    src={logo.src}
                     alt="Logo"
                     objectFit="contain"
-                    width="1000px" // Adjust the size of the logo as needed
+                    width="1000px"
                     height="auto"
                 />
             </Box>
