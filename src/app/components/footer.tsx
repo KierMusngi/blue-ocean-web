@@ -25,7 +25,7 @@ export const Footer = () => {
                     </AbsoluteCenter>
                 </Box>
                 <Box position='relative' width='100%'>
-                        <Center mt='100px' width='1000px'>
+                        <Center mt='150px' width='1000px'>
                             <Container>
                             <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3866.621685543445!2d120.99318127677522!3d14.275271484955551!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x33bd7df7d1647689%3A0x3f4e01ee20de4da6!2sBLUE%20OCEAN%20GARMENTS%20%26%20SAFETY%20SUPPLY%20INC.!5e0!3m2!1sen!2sph!4v1724856532249!5m2!1sen!2sph"
                                 width="700"
