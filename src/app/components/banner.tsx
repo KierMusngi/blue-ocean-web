@@ -1,7 +1,4 @@
 import { Image, Box } from "@chakra-ui/react";
-import bg from '../../assets/images/ocean.png'
-import logo from '../../assets/images/blue-ocean-logo.png'
-
 
 export const Banner = () => {
     return (
@@ -16,7 +13,7 @@ export const Banner = () => {
             position='relative'
         >
             <Image
-                src={bg.src}
+                src='/images/ocean.png'
                 alt="Blue Ocean Strategy"
                 objectFit="cover"
                 width="100%"
@@ -31,7 +28,7 @@ export const Banner = () => {
                 transform="translate(-50%, -50%)"
             >
                 <Image
-                    src={logo.src}
+                    src='/images/blue-ocean-logo.png'
                     alt="Logo"
                     objectFit="contain"
                     width="1000px"

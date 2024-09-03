@@ -1,10 +1,9 @@
 import { AbsoluteCenter, Box, Button, Container, FormControl, FormLabel, Heading, Input, Textarea, VStack } from "@chakra-ui/react";
-import bg from '../../assets/images/ocean-update.png';
 
 export const ContactUs = () => {
     return (
         <Container maxW='100%' bg='#394867' color='white'
-            backgroundImage={`url(${bg.src})`}
+            backgroundImage={`url(/images/ocean-update.png)`}
             backgroundPosition='center'
             backgroundSize='cover'
             backgroundRepeat='no-repeat'

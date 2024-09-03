@@ -1,5 +1,4 @@
 import { AbsoluteCenter, Box, Center, Container, Image, Heading } from "@chakra-ui/react";
-import bg from '../../assets/images/safety.png';
 
 export const Virtue = () => {
     return (
@@ -11,7 +10,7 @@ export const Virtue = () => {
                     </Center>
                     <Center>
                         <Image
-                            src={bg.src}
+                            src='/images/safety.png'
                             alt="Blue Ocean Strategy"
                             objectFit="contain"
                             width="650px"

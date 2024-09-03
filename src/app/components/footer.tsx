@@ -1,5 +1,5 @@
 import { AbsoluteCenter, Box, Image, Center, Container, Flex, Text, Link, Spacer, SimpleGrid } from "@chakra-ui/react";
-import blueOceanlogo from '../../assets/images/blue-ocean-logo.png';
+
 import { AiFillFacebook } from "react-icons/ai";
 
 export const Footer = () => {
@@ -11,7 +11,7 @@ export const Footer = () => {
                     <AbsoluteCenter>
                         <Center>
                             <Image
-                                src={blueOceanlogo.src}
+                                src='/images/blue-ocean-logo.png'
                                 w='300px'
                             />
                         </Center>
