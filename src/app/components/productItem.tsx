@@ -1,23 +1,23 @@
 import { Card, CardBody, Divider, Heading, Stack, Image, Text } from "@chakra-ui/react";
 
 type SampleCardProps = {
-  imageSrc: string
+  id: number,
+  name: string,
+  description: string,
+  src: string
 };
 
-export const ProductItem = ({ imageSrc }: SampleCardProps) => {
+export const ProductItem = ({ name, description, src }: SampleCardProps) => {
     return (
         <Card maxW='sm'>
               <CardBody>
                 <Image
-                  src={imageSrc}
+                  src={src}
                   alt='Green double couch with wooden legs'
                   borderRadius='lg' />
                 <Stack mt='6' spacing='3'>
-                  <Heading size='md'>Cover alls</Heading>
-                  <Text>
-                    Cover All Protective Gear: Durable, high-quality safety garments ensuring
-                    maximum protection and comfort in hazardous work environments.
-                  </Text>
+                  <Heading size='md'>{name}</Heading>
+                  <Text>{description}</Text>
                 </Stack>
               </CardBody>
               <Divider />
