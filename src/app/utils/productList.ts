@@ -3,6 +3,7 @@ type Product = {
     name: string;
     description: string;
     src: string;
+    colors?: string[]
 }
 
 export const products: Product[] = [
@@ -94,7 +95,8 @@ export const products: Product[] = [
         id: 15,
         name: "Coveralls",
         description: "Full-body coveralls for industrial work.",
-        src: "/images/cover-alls.png"
+        src: "/images/cover-alls.png",
+        colors: ["blue", "orange"]
     },
     {
         id: 16,

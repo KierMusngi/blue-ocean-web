@@ -1,6 +1,5 @@
 import { Box, Center, Container, Flex, SimpleGrid } from "@chakra-ui/react";
 import { ProductItem } from "./productItem";
-
 import { products } from "../utils/productList";
 
 export const Gallery = () => {
@@ -17,6 +16,7 @@ export const Gallery = () => {
                                         name={product.name}
                                         description={product.description}
                                         src={product.src}
+                                        colors={product.colors}
                                     />
                                 </Box>
                             ))
