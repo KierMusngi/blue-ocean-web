@@ -1,61 +1,31 @@
-# Blueocean Garments Website
+# Blue Ocean Garments & Safety Supply
 
-A modern, responsive static website for Blueocean Garments, featuring a product gallery, about section, and contact form.
+A responsive static website for Blue Ocean Garments & Safety Supply Inc., built with HTML, CSS, and vanilla JavaScript.
 
 ## Features
 
-- Responsive design that works on all devices
-- Modern and clean user interface
-- Product gallery with hover effects
-- Contact form with validation
-- Smooth scrolling navigation
-- Mobile-friendly navigation menu
-- Social media integration
+- Product catalogue grouped by safety equipment, workwear, hospitality uniforms, officers' uniforms, and gloves.
+- Responsive layouts and an accessible mobile navigation menu.
+- Product-specific email inquiry links, phone and email contact links, Facebook page, and embedded map.
+- Product specifications that need confirmation are clearly identified rather than presented as certified claims.
+- No build step, framework, or backend is required.
 
-## Technologies Used
+## Run locally
 
-- HTML5
-- CSS3
-- JavaScript (ES6+)
-- Font Awesome Icons
+Open `index.html` in a browser, or use a local static server such as the VS Code Live Server extension.
 
-## Setup Instructions
+Google Fonts are loaded from Google Fonts when a network connection is available; local system sans-serif fonts are used as a fallback.
 
-1. Clone the repository
-2. Open `index.html` in your web browser
-3. For development, you can use any local server (e.g., Live Server in VS Code)
+## Project structure
 
-## Project Structure
-
-```
-blueocean-garments/
-├── index.html          # Main HTML file
-├── styles.css          # CSS styles
-├── script.js           # JavaScript functionality
-└── images/             # Image assets
-    ├── hero-bg.jpg
-    ├── product1.jpg
-    ├── product2.jpg
-    ├── product3.jpg
-    └── about.jpg
+```text
+index.html       Main page and product catalogue
+styles.css       Layout, theme, and responsive styles
+script.js        Mobile navigation and current-year display
+SUGGESTIONS.md   Content, SEO, photography, and launch checklist
+images/          Company branding, product photos, and site imagery
 ```
 
-## Image Requirements
+## Before launch
 
-Please ensure you have the following images in the `images` directory:
-- hero-bg.jpg (1920x1080px recommended)
-- product1.jpg, product2.jpg, product3.jpg (800x600px recommended)
-- about.jpg (800x600px recommended)
-
-## Browser Support
-
-The website is compatible with:
-- Chrome (latest)
-- Firefox (latest)
-- Safari (latest)
-- Edge (latest)
-- Mobile browsers (iOS and Android)
-
-## License
-
-This project is licensed under the MIT License. 
+Verify the contact details, map location, product availability, sizing, materials, and any safety certifications. See [SUGGESTIONS.md](SUGGESTIONS.md) for the full checklist.
