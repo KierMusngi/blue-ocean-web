@@ -82,6 +82,87 @@ button:focus-visible {
     backdrop-filter: blur(14px);
 }
 
+.christmas-lights,
+.christmas-hat,
+.christmas-tree {
+    display: none;
+}
+
+.christmas-lights {
+    position: absolute;
+    z-index: 1;
+    top: 0;
+    right: 0;
+    left: 0;
+    height: 14px;
+    align-items: flex-start;
+    justify-content: space-between;
+    padding: 5px clamp(15px, 3vw, 40px) 0;
+    pointer-events: none;
+}
+
+.christmas-lights::before {
+    position: absolute;
+    top: 0;
+    right: 0;
+    left: 0;
+    height: 3px;
+    border-bottom: 1px solid rgba(32, 73, 55, 0.75);
+    border-radius: 0 0 50% 50%;
+    content: "";
+}
+
+.christmas-lights span {
+    position: relative;
+    width: 8px;
+    height: 8px;
+    border-radius: 50% 50% 48% 48%;
+    background: #d94349;
+    box-shadow: 0 0 8px currentColor;
+    color: #d94349;
+    animation: christmas-glow 2.4s ease-in-out infinite alternate;
+}
+
+.christmas-lights span::before {
+    position: absolute;
+    top: -2px;
+    left: 3px;
+    width: 1px;
+    height: 2px;
+    background: rgba(32, 73, 55, 0.8);
+    content: "";
+}
+
+.christmas-lights span:nth-child(3n + 2) {
+    background: #e5b847;
+    color: #e5b847;
+    animation-delay: 400ms;
+}
+
+.christmas-lights span:nth-child(3n) {
+    background: #30a887;
+    color: #30a887;
+    animation-delay: 800ms;
+}
+
+.christmas-season .christmas-lights {
+    display: flex;
+}
+
+.brand {
+    position: relative;
+}
+
+.christmas-season .christmas-hat {
+    position: absolute;
+    top: -4px;
+    left: 13%;
+    z-index: 2;
+    display: block;
+    width: 28px;
+    transform: rotate(12deg);
+}
+
 .navbar {
     display: flex;
     min-height: var(--header-height);
@@ -780,6 +861,13 @@ a.contact-card:hover {
     background: #041f32;
 }
 
+.christmas-season .christmas-tree {
+    display: block;
+    width: 46px;
+    height: 62px;
+    margin: 12px 0 0 auto;
+}
+
 .footer-main {
     display: grid;
     grid-template-columns: 1.5fr 0.65fr 0.85fr;
@@ -853,6 +941,16 @@ a.contact-card:hover {
 
 .footer-bottom a {
     font-size: 0.76rem;
+}
+
+@keyframes christmas-glow {
+    from {
+        opacity: 0.7;
+    }
+
+    to {
+        opacity: 1;
+    }
 }
 
 @media (min-width: 1500px) {

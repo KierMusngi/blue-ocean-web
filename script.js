@@ -8,6 +8,14 @@ document.addEventListener('DOMContentLoaded', () => {
         currentYear.textContent = String(new Date().getFullYear());
     }
 
+    const today = new Date();
+    const month = today.getMonth();
+    const day = today.getDate();
+    document.body.classList.toggle(
+        'christmas-season',
+        (month === 11 && day >= 1) || (month === 0 && day <= 15)
+    );
+
     if (!navigation || !menuToggle || !navLinks) {
         return;
     }

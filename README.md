@@ -7,6 +7,7 @@ A responsive static website for Blue Ocean Garments & Safety Supply Inc., built 
 - Product catalogue grouped by safety equipment, workwear, hospitality uniforms, officers' uniforms, and gloves.
 - Responsive layouts and an accessible mobile navigation menu.
 - Product-specific email inquiry links, phone and email contact links, Facebook page, and embedded map.
+- Seasonal Christmas lights, a Santa hat, and a tree shown from December 1 through January 15.
 - Product specifications that need confirmation are clearly identified rather than presented as certified claims.
 - No build step, framework, or backend is required.
 
@@ -21,7 +22,7 @@ Google Fonts are loaded from Google Fonts when a network connection is available
 ```text
 index.html       Main page and product catalogue
 styles.css       Layout, theme, and responsive styles
-script.js        Mobile navigation and current-year display
+script.js        Mobile navigation, current-year display, and seasonal theme toggle
 SUGGESTIONS.md   Content, SEO, photography, and launch checklist
 images/          Company branding, product photos, and site imagery
 ```
